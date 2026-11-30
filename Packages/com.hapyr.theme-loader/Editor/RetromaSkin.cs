@@ -151,13 +151,23 @@ namespace Hapyr.Retroma
                     state.scaledBackgrounds = e.scaled;
                 state.textColor = e.text;
             }
-            // Checkbox states without a stored entry (hover has nothing set) may still hold our 1x images.
+            // Checkbox states without a stored entry (hover has nothing set) may still hold our images.
             foreach (List<GUIStyle> styles in skins)
+            {
                 foreach (GUIStyle style in styles)
-                    if (style != null)
-                        for (int c = 0; c < 8; c++)
-                            if (IsOurs(State(style, c).background))
-                                State(style, c).background = null;
+                {
+                    if (style == null)
+                        continue;
+                    for (int c = 0; c < 8; c++)
+                    {
+                        GUIStyleState state = State(style, c);
+                        if (IsOurs(state.background))
+                            state.background = null;
+                        if (HasOurs(state.scaledBackgrounds))
+                            state.scaledBackgrounds = new Texture2D[0];
+                    }
+                }
+            }
             s.garbage.AddRange(s.made);
             s.made.Clear();
             s.originals.Clear();
@@ -234,7 +244,7 @@ namespace Hapyr.Retroma
                     {
                         GUIStyleState state = State(style, c);
                         Texture2D bg = IsOurs(state.background) ? null : state.background;
-                        Texture2D[] scaled = state.scaledBackgrounds;
+                        Texture2D[] scaled = HasOurs(state.scaledBackgrounds) ? null : state.scaledBackgrounds;
                         Color text = state.textColor;
                         bool hasScaled = scaled != null && scaled.Length > 0;
                         if (bg == null && !hasScaled && text == Color.black)
@@ -261,7 +271,12 @@ namespace Hapyr.Retroma
         // square on a navy panel is otherwise close to invisible).
         private static readonly string[] CheckboxSuffix = { "_bg", "_bg_hover", "_bg_hover", "_bg_focus", "_on", "_on_hover", "_on_hover", "_on_focus" };
 
-        private static bool CheckboxesThemed(List<GUISkin> dark) => dark.All(k => k.toggle == null || IsOurs(k.toggle.normal.background));
+        private static bool CheckboxesThemed(List<GUISkin> dark) => dark.All(k => k.toggle == null || CheckboxThemed(k.toggle));
+
+        private static bool CheckboxThemed(GUIStyle toggle) =>
+            IsOurs(toggle.normal.background) && IsOurs(toggle.normal.scaledBackgrounds?.FirstOrDefault());
+
+        private static bool HasOurs(Texture2D[] scaled) => scaled != null && scaled.Any(IsOurs);
 
         /// <summary>Cheap check for a timer: puts the checkbox images back if Unity reset them (no object search).</summary>
         public static void KeepCheckboxes()
@@ -270,7 +285,7 @@ namespace Hapyr.Retroma
             if (s == null || s.originals.Count == 0 || s.paletteKey != Key())
                 return;
             GUIStyle toggle = EditorStyles.toggle;
-            if (toggle == null || IsOurs(toggle.normal.background))
+            if (toggle == null || CheckboxThemed(toggle))
                 return;
             ThemeCheckboxes(CollectAll(), s.made);
         }
@@ -291,8 +306,8 @@ namespace Hapyr.Retroma
                         continue;
                     if (first.StartsWith("Retroma:", StringComparison.Ordinal))
                         first = first.Substring(8);
-                    bool mixed = first == "toggle mixed@2x";
-                    if (!mixed && first != "toggle@2x")
+                    bool mixed = first == "toggle mixed@2x" || first == "d_toggle_mixed_bg@2x";
+                    if (!mixed && first != "toggle@2x" && first != "d_toggle_bg@2x")
                         continue;
                     for (int c = 0; c < 8; c++)
                     {
@@ -301,21 +316,33 @@ namespace Hapyr.Retroma
                             continue;   // a real 1x image: the skin pass already themed it
                         string suffix = CheckboxSuffix[c];
                         string name = mixed ? "d_toggle_mixed" + suffix.Replace("_on", "_bg") : "d_toggle" + suffix;
-                        if (!cache.TryGetValue(name, out Texture2D tex))
-                        {
-                            tex = CheckboxImage(name, c == 1 || c == 2 || c == 5 || c == 6);
-                            if (tex != null)
-                                made.Add(tex);
-                            cache[name] = tex;
-                        }
+                        bool hover = c == 1 || c == 2 || c == 5 || c == 6;
+                        Texture2D tex = CachedCheckbox(cache, made, name, hover, 1);
                         if (tex != null)
                             state.background = tex;
+                        // At 200 % scaling Unity draws the @2x images, whose dark-skin versions are an older gradient
+                        // design: use the flat d_toggle_*@2x set like the 1x pass (hover states have none of their own).
+                        Texture2D tex2 = CachedCheckbox(cache, made, name + "@2x", hover, 2);
+                        if (tex2 != null)
+                            state.scaledBackgrounds = new[] { tex2 };
                     }
                 }
             }
         }
 
-        private static Texture2D CheckboxImage(string name, bool hover)
+        private static Texture2D CachedCheckbox(Dictionary<string, Texture2D> cache, List<Texture2D> made, string name, bool hover, int scale)
+        {
+            if (cache.TryGetValue(name, out Texture2D tex))
+                return tex;
+            tex = CheckboxImage(name, hover, scale);
+            if (tex != null)
+                made.Add(tex);
+            cache[name] = tex;
+            return tex;
+        }
+
+        // scale 1 = 1x image on a 16x15 canvas with a 1 px ring; scale 2 = @2x image on 32x30 with a 2 px ring.
+        private static Texture2D CheckboxImage(string name, bool hover, int scale)
         {
             Texture2D src = EditorGUIUtility.Load(name) as Texture2D;
             if (src == null)
@@ -343,8 +370,7 @@ namespace Hapyr.Retroma
                     Color32 p = px[y * w + x];
                     if (p.a == 0 || Saturated(p))
                         continue;   // keep the focus ring (accent)
-                    bool ring = x == 0 || y == 0 || x == w - 1 || y == h - 1 ||
-                                px[y * w + x - 1].a == 0 || px[y * w + x + 1].a == 0 || px[(y - 1) * w + x].a == 0 || px[(y + 1) * w + x].a == 0;
+                    bool ring = IsRing(px, w, h, x, y, scale);
                     if (!ring && Luma(p) > 30f)
                         continue;   // the tick / dash and its soft edge keep their mapped text colour
                     Color32 o = ring ? edge : fill;
@@ -354,7 +380,7 @@ namespace Hapyr.Retroma
             }
             // The checkbox styles slice their background with border l:16 t:15 r:0 b:0, so the image must fill exactly that
             // corner (a 14x14 image would be stretched across the label). Put it top-left on a transparent 16x15 canvas.
-            int cw = Math.Max(w, 16), ch = Math.Max(h, 15);
+            int cw = Math.Max(w, 16 * scale), ch = Math.Max(h, 15 * scale);
             var canvas = new Color32[cw * ch];
             for (int y = 0; y < h; y++)
                 Array.Copy(outPx, y * w, canvas, (y + ch - h) * cw, w);
@@ -362,6 +388,23 @@ namespace Hapyr.Retroma
             tex.SetPixels32(canvas);
             tex.Apply(false, false);
             return tex;
+        }
+
+        // Within "width" pixels (diamond) of the image edge or a transparent pixel.
+        private static bool IsRing(Color32[] px, int w, int h, int x, int y, int width)
+        {
+            for (int dy = -width; dy <= width; dy++)
+            {
+                for (int dx = -width; dx <= width; dx++)
+                {
+                    if ((dx == 0 && dy == 0) || Math.Abs(dx) + Math.Abs(dy) > width)
+                        continue;
+                    int nx = x + dx, ny = y + dy;
+                    if (nx < 0 || ny < 0 || nx >= w || ny >= h || px[ny * w + nx].a == 0)
+                        return true;
+                }
+            }
+            return false;
         }
 
         private static bool Saturated(Color32 p)

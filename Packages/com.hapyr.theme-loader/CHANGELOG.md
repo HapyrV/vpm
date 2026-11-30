@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2 - 2026-11-30
+
+- Fixed: at 200 % display scaling IMGUI checkboxes still showed Unity's older gradient design (only recoloured). They now
+  use Unity's flat 2x checkbox images, recoloured with the same accent edge as at 100 %, including the hover and mixed
+  states, and Unity's own images come back when the theme is turned off.
+
 ## 1.2.1 - 2026-11-30
 
 - Fixed: the Poiyomi / Thry material inspector kept Unity greys in its buttons, dropdowns (Rendering mode, Queue, Lock),

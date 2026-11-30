@@ -72,10 +72,10 @@
                                                },
                      "com.hapyr.theme-loader":  {
                                                     "versions":  {
-                                                                     "1.2.1":  {
+                                                                     "1.2.2":  {
                                                                                    "name":  "com.hapyr.theme-loader",
                                                                                    "displayName":  "Hapyr Theme Loader",
-                                                                                   "version":  "1.2.1",
+                                                                                   "version":  "1.2.2",
                                                                                    "unity":  "2022.3",
                                                                                    "description":  "Themes the whole Unity editor in Retroma, a neon-dark look derived from one accent colour (after the MIT-licensed Obsidian theme Retroma). Presets, theme files, dotted backgrounds. Nothing in Unity is edited and switching it off puts everything back. Settings: Tools \u003e Hapyr \u003e Theme Loader.",
                                                                                    "author":  {
@@ -99,8 +99,8 @@
                                                                                    "legacyFiles":  {
 
                                                                                                    },
-                                                                                   "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.theme-loader-1.2.1.zip",
-                                                                                   "zipSHA256":  "c14735ed6499513d1df6112a0dae1b4ebcdf0f0da032227869af8b7f9b70d571"
+                                                                                   "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.theme-loader-1.2.2.zip",
+                                                                                   "zipSHA256":  "18b8c01895314a508ce6405c905e481509b8d7a113ea91b5245f1b909a25dc28"
                                                                                }
                                                                  }
                                                 }
