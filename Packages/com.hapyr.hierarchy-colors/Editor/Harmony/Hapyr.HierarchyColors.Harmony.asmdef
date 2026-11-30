@@ -1,0 +1,29 @@
+{
+    "name": "Hapyr.HierarchyColors.Harmony",
+    "rootNamespace": "Hapyr.HierarchyColors",
+    "references": [
+        "Hapyr.HierarchyColors",
+        "Hapyr.HierarchyColors.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "0Harmony.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "HAPYR_HARMONY"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "",
+            "define": "HAPYR_HARMONY"
+        }
+    ],
+    "noEngineReferences": false
+}

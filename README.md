@@ -1,12 +1,13 @@
 # Hapyr Tools for Unity
 
-Three editor tools for VRChat creators (Unity 2022.3), each its own package:
+Four editor tools for VRChat creators (Unity 2022.3), each its own package:
 
 | Package | What it does | Open it from |
 |---|---|---|
 | [Menu Sorter](Packages/com.hapyr.menu-sorter/README.md) (`com.hapyr.menu-sorter`) | Sorts Tools, GameObject, the Project right-click menu, Create, Window, Help and top-bar add-on menus into submenus | Tools > Hapyr > Menu Sorter |
 | [Theme Loader](Packages/com.hapyr.theme-loader/README.md) (`com.hapyr.theme-loader`) | Themes the whole editor in Retroma, built from any colour you pick; presets, dotted backgrounds, theme files | Tools > Hapyr > Theme Loader |
 | [Font Loader](Packages/com.hapyr.font-loader/README.md) (`com.hapyr.font-loader`) | Your own fonts for editor text, sized to match Unity's; install from .zip, font file or Windows fonts | Tools > Hapyr > Font Loader |
+| [Hierarchy Colours](Packages/com.hapyr.hierarchy-colors/README.md) (`com.hapyr.hierarchy-colors`) | Colours GameObject names in the Hierarchy (presets, any colour, bold); shows Color Labeler labels the same way; editor only | Right-click in the Hierarchy > Hierarchy Colour; Tools > Hapyr > Hierarchy Colours |
 
 ![Menu Sorter settings](screenshots/menu-sorter.png)
 

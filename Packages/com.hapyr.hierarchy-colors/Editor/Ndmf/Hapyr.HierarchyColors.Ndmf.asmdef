@@ -1,0 +1,27 @@
+{
+    "name": "Hapyr.HierarchyColors.Ndmf",
+    "rootNamespace": "Hapyr.HierarchyColors",
+    "references": [
+        "Hapyr.HierarchyColors",
+        "nadena.dev.ndmf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "HAPYR_NDMF"
+    ],
+    "versionDefines": [
+        {
+            "name": "nadena.dev.ndmf",
+            "expression": "",
+            "define": "HAPYR_NDMF"
+        }
+    ],
+    "noEngineReferences": false
+}

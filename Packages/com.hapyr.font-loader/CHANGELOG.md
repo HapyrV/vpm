@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2026-11-30
+
+- The "Other Hapyr tools" buttons on the settings page include the new Hierarchy Colours tool.
+
 ## 1.1.1 - 2026-11-30
 
 - Fixed: bold text from other tools (the VRChat SDK's titles, coloured Hierarchy rows, ...) still looked smeared and

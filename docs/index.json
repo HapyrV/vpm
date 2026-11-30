@@ -6,10 +6,10 @@
     "packages":  {
                      "com.hapyr.font-loader":  {
                                                    "versions":  {
-                                                                    "1.1.1":  {
+                                                                    "1.1.2":  {
                                                                                   "name":  "com.hapyr.font-loader",
                                                                                   "displayName":  "Hapyr Font Loader",
-                                                                                  "version":  "1.1.1",
+                                                                                  "version":  "1.1.2",
                                                                                   "unity":  "2022.3",
                                                                                   "description":  "Uses your own fonts for the Unity editor\u0027s text (IMGUI and UI Toolkit), sized to match Unity\u0027s letter height. Install fonts from a .zip, a font file or the fonts installed in Windows. No fonts are included. Settings: Tools \u003e Hapyr \u003e Font Loader.",
                                                                                   "author":  {
@@ -32,17 +32,52 @@
                                                                                   "legacyFiles":  {
 
                                                                                                   },
-                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.font-loader-1.1.1.zip",
-                                                                                  "zipSHA256":  "7990032dec02653bed913edc549f7efabecd91a49d3d5d9f10b1cd7bee56163f"
+                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.font-loader-1.1.2.zip",
+                                                                                  "zipSHA256":  "48206feadf81d6dcfb4cc7483b761e63bbf7f5bce48e43ed57d03e16d4567725"
                                                                               }
                                                                 }
                                                },
+                     "com.hapyr.hierarchy-colors":  {
+                                                        "versions":  {
+                                                                         "1.0.0":  {
+                                                                                       "name":  "com.hapyr.hierarchy-colors",
+                                                                                       "displayName":  "Hapyr Hierarchy Colours",
+                                                                                       "version":  "1.0.0",
+                                                                                       "unity":  "2022.3",
+                                                                                       "description":  "Colours the names of GameObjects in the Hierarchy. Right-click an object \u003e Hierarchy Colour to pick a pastel preset or any colour, and make group headers bold. Labels from Color Labeler show the same way. Editor only: the colours are stripped from avatar builds. Settings: Tools \u003e Hapyr \u003e Hierarchy Colours.",
+                                                                                       "author":  {
+                                                                                                      "name":  "Hapyr",
+                                                                                                      "url":  "https://github.com/HapyrV"
+                                                                                                  },
+                                                                                       "license":  "MIT",
+                                                                                       "keywords":  [
+                                                                                                        "hierarchy",
+                                                                                                        "colour",
+                                                                                                        "color",
+                                                                                                        "label",
+                                                                                                        "editor",
+                                                                                                        "vrchat"
+                                                                                                    ],
+                                                                                       "vpmDependencies":  {
+
+                                                                                                           },
+                                                                                       "legacyFolders":  {
+
+                                                                                                         },
+                                                                                       "legacyFiles":  {
+
+                                                                                                       },
+                                                                                       "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.hierarchy-colors-1.0.0.zip",
+                                                                                       "zipSHA256":  "82b7b33eb238a2fc99a80f9b810544fbb40b3438db23b27f1c6ef1a1c4a475c4"
+                                                                                   }
+                                                                     }
+                                                    },
                      "com.hapyr.menu-sorter":  {
                                                    "versions":  {
-                                                                    "1.1.0":  {
+                                                                    "1.1.1":  {
                                                                                   "name":  "com.hapyr.menu-sorter",
                                                                                   "displayName":  "Hapyr Menu Sorter",
-                                                                                  "version":  "1.1.0",
+                                                                                  "version":  "1.1.1",
                                                                                   "unity":  "2022.3",
                                                                                   "description":  "Sorts Unity\u0027s cluttered menus (Tools, GameObject, the Project right-click menu, Create, Window, Help and add-on menus in the top bar) into tidy submenus. Nothing inside your packages is edited. Settings: Tools \u003e Hapyr \u003e Menu Sorter.",
                                                                                   "author":  {
@@ -65,17 +100,17 @@
                                                                                   "legacyFiles":  {
 
                                                                                                   },
-                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.menu-sorter-1.1.0.zip",
-                                                                                  "zipSHA256":  "9577aef40383da34c82bc3fc67dcfe437d6804c0e0e14a6c031d6df8a8eacdf9"
+                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.menu-sorter-1.1.1.zip",
+                                                                                  "zipSHA256":  "6fdf594cdbdbc66b05a619aa674d9f45ad196c4178e90e012343fe7411eafde6"
                                                                               }
                                                                 }
                                                },
                      "com.hapyr.theme-loader":  {
                                                     "versions":  {
-                                                                     "1.2.3":  {
+                                                                     "1.2.4":  {
                                                                                    "name":  "com.hapyr.theme-loader",
                                                                                    "displayName":  "Hapyr Theme Loader",
-                                                                                   "version":  "1.2.3",
+                                                                                   "version":  "1.2.4",
                                                                                    "unity":  "2022.3",
                                                                                    "description":  "Themes the whole Unity editor in Retroma, built from any colour you pick: backgrounds, panels, text and borders are all derived from it. Colour presets, optional dotted backgrounds, themed title bars, per-part switches and shareable theme files. Nothing in Unity is edited and switching it off puts everything back. Settings: Tools \u003e Hapyr \u003e Theme Loader.",
                                                                                    "author":  {
@@ -99,8 +134,8 @@
                                                                                    "legacyFiles":  {
 
                                                                                                    },
-                                                                                   "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.theme-loader-1.2.3.zip",
-                                                                                   "zipSHA256":  "ee8ec5d767ae866869672b6034a90ffb82c511fb4a8eef426180a4193ec3a4cb"
+                                                                                   "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.theme-loader-1.2.4.zip",
+                                                                                   "zipSHA256":  "4369ba7e8e72b4468b5d6a910bf8931399f3c02900c32c1f21b6ced0aee44515"
                                                                                }
                                                                  }
                                                 }

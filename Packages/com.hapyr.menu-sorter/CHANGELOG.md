@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2026-11-30
+
+- The "Other Hapyr tools" buttons on the settings page include the new Hierarchy Colours tool.
+
 ## 1.1.0 - 2026-11-30
 
 - Fixed: renaming a group that ends or starts with "/" left the "Entries no group lists" choice pointing at the old name.

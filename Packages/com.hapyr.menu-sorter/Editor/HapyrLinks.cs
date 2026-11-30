@@ -16,6 +16,7 @@ namespace Hapyr.MenuSorter
             ("Theme Loader", "Preferences/Hapyr/Theme Loader", "Hapyr.Retroma.RetromaEditorTheme, Hapyr.ThemeLoader.Editor"),
             ("Font Loader", "Project/Hapyr/Font Loader", "Hapyr.FontLoader.FontLoader, Hapyr.FontLoader.Editor"),
             ("Menu Sorter", "Project/Hapyr/Menu Sorter", "Hapyr.MenuSorter.MenuSorter, Hapyr.MenuSorter.Editor"),
+            ("Hierarchy Colours", "Preferences/Hapyr/Hierarchy Colours", "Hapyr.HierarchyColors.HierarchyColors, Hapyr.HierarchyColors.Editor"),
         };
 
         private static (string label, string path)[] installed;

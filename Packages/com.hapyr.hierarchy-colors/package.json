@@ -1,0 +1,23 @@
+{
+  "name": "com.hapyr.hierarchy-colors",
+  "displayName": "Hapyr Hierarchy Colours",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Colours the names of GameObjects in the Hierarchy. Right-click an object > Hierarchy Colour to pick a pastel preset or any colour, and make group headers bold. Labels from Color Labeler show the same way. Editor only: the colours are stripped from avatar builds. Settings: Tools > Hapyr > Hierarchy Colours.",
+  "author": {
+    "name": "Hapyr",
+    "url": "https://github.com/HapyrV"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hierarchy",
+    "colour",
+    "color",
+    "label",
+    "editor",
+    "vrchat"
+  ],
+  "vpmDependencies": {},
+  "legacyFolders": {},
+  "legacyFiles": {}
+}

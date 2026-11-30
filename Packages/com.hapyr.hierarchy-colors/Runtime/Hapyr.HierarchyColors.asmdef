@@ -1,0 +1,20 @@
+{
+    "name": "Hapyr.HierarchyColors",
+    "rootNamespace": "Hapyr.HierarchyColors",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "",
+            "define": "HAPYR_VRCSDK"
+        }
+    ],
+    "noEngineReferences": false
+}

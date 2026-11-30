@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4 - 2026-11-30
+
+- The "Other Hapyr tools" buttons on the settings page include the new Hierarchy Colours tool.
+
 ## 1.2.3 - 2026-11-30
 
 - The package description, README and settings page now describe the theme as it is: built from any colour you pick, with
