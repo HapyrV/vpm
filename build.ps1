@@ -149,7 +149,7 @@ $html = @"
   <p>Editor tools for VRChat creators: tidy menus, a whole-editor theme and your own editor fonts. Unity 2022.3.</p>
   <a class="add" href="$(Esc $add)">Add to VCC</a>
   <p>Or add this listing by URL in VCC / ALCOM / vrc-get: <code>$(Esc "$BaseUrl/index.json")</code></p>
-$cards  <footer>MIT licence. The Retroma colours are derived from <a href="https://github.com/emarpiee/Retroma">Retroma</a> by emarpiee (MIT).</footer>
+$cards  <footer>MIT licence. Retroma started from <a href="https://github.com/emarpiee/Retroma">Retroma</a>, an Obsidian theme by emarpiee (MIT).</footer>
 </main>
 </body>
 </html>

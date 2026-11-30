@@ -5,7 +5,7 @@ Three editor tools for VRChat creators (Unity 2022.3), each its own package:
 | Package | What it does | Open it from |
 |---|---|---|
 | [Menu Sorter](Packages/com.hapyr.menu-sorter/README.md) (`com.hapyr.menu-sorter`) | Sorts Tools, GameObject, the Project right-click menu, Create, Window, Help and top-bar add-on menus into submenus | Tools > Hapyr > Menu Sorter |
-| [Theme Loader](Packages/com.hapyr.theme-loader/README.md) (`com.hapyr.theme-loader`) | Themes the whole editor in Retroma, derived from one accent colour; presets and theme files | Tools > Hapyr > Theme Loader |
+| [Theme Loader](Packages/com.hapyr.theme-loader/README.md) (`com.hapyr.theme-loader`) | Themes the whole editor in Retroma, built from any colour you pick; presets, dotted backgrounds, theme files | Tools > Hapyr > Theme Loader |
 | [Font Loader](Packages/com.hapyr.font-loader/README.md) (`com.hapyr.font-loader`) | Your own fonts for editor text, sized to match Unity's; install from .zip, font file or Windows fonts | Tools > Hapyr > Font Loader |
 
 ![Menu Sorter settings](screenshots/menu-sorter.png)
@@ -31,4 +31,4 @@ Packages need their `.meta` files (stable GUIDs): open a project that references
 
 ## Licence
 
-MIT. The Retroma colour scheme is derived from [Retroma](https://github.com/emarpiee/Retroma) by emarpiee (MIT).
+MIT. Retroma started from [Retroma](https://github.com/emarpiee/Retroma), an Obsidian theme by emarpiee (MIT).

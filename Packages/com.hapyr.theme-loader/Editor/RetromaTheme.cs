@@ -13,7 +13,7 @@ namespace Hapyr.Retroma
     public static class RetromaPalette
     {
         public const string PrefKey = "Hapyr.Retroma.AccentHex";
-        public const string DefaultAccentHex = "#8a5cf5";   // Obsidian's default accent: what Retroma derives from when none is set
+        public const string DefaultAccentHex = "#8a5cf5";   // Retroma Classic purple: the accent used when none is set
 
         private const double ChromaScale = 0.3;
         private const double PrimaryRotation = 330.0;
@@ -209,7 +209,7 @@ namespace Hapyr.Retroma
             EditorGUI.DrawRect(line, RetromaPalette.Accent);
         }
 
-        /// <summary>Drop-in for EditorGUILayout.HelpBox: a neon-bordered card tinted by message type.</summary>
+        /// <summary>Drop-in for EditorGUILayout.HelpBox: an accent-bordered card tinted by message type.</summary>
         public static void HelpBox(string message, MessageType type)
         {
             Ensure();
@@ -234,7 +234,7 @@ namespace Hapyr.Retroma
             GUILayout.Label(message, style);
         }
 
-        /// <summary>A small coloured label tab, like the group titles on an Obsidian canvas ("MY AVATAR").</summary>
+        /// <summary>A small coloured label tab ("MY AVATAR").</summary>
         public static void Chip(string text, Color color)
         {
             Ensure();

@@ -5,7 +5,7 @@ using UnityEngine;
 namespace Hapyr.Retroma
 {
     /// <summary>
-    /// The faint dot pattern drawn over the big window and panel backgrounds, like the Obsidian canvas. Drawing it over
+    /// The faint dot pattern drawn over the big window and panel backgrounds. Drawing it over
     /// Unity's own panels needs a Harmony patch on GUIStyle.Draw, which lives in the optional Hapyr.ThemeLoader.Dots assembly
     /// (compiled only when the VRChat SDK's Harmony is in the project); it registers itself in <see cref="Patcher"/>.
     /// Without it, dots still appear in windows that use RetromaGui.

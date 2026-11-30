@@ -82,10 +82,10 @@ namespace Hapyr.Retroma
             public Preset(string name, string accent) { Name = name; Accent = accent; }
         }
 
-        /// <summary>Retroma's default (Obsidian's purple), the Retroma Matcha blue, and Retroma's --hue-* colours.</summary>
+        /// <summary>Retroma Classic purple, Retroma Matcha blue, and a range of hue colours.</summary>
         public static readonly Preset[] Presets =
         {
-            new Preset("Retroma (Obsidian purple)", "#8a5cf5"), new Preset("Retroma Matcha (blue)", "#2196f3"),
+            new Preset("Retroma Classic (purple)", "#8a5cf5"), new Preset("Retroma Matcha (blue)", "#2196f3"),
             new Preset("Red", "#d32f2f"), new Preset("Orange", "#ff9800"), new Preset("Yellow", "#ffeb3b"), new Preset("Green", "#4caf50"),
             new Preset("Indigo", "#3f51b5"), new Preset("Violet", "#9c27b0"), new Preset("Vermillion", "#ff5722"), new Preset("Amber", "#ffb300"),
             new Preset("Lime", "#8bc34a"), new Preset("Teal", "#009688"), new Preset("Purple", "#673ab7"), new Preset("Magenta", "#e91e63"),

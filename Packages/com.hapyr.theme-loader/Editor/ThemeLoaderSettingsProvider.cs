@@ -24,7 +24,7 @@ namespace Hapyr.Retroma
             EditorGUIUtility.labelWidth = 200f;
             using (new EditorGUILayout.VerticalScope(new GUIStyle { padding = new RectOffset(10, 10, 6, 6) }))
             {
-                EditorGUILayout.LabelField("Retroma: a neon-dark editor theme derived from one accent colour (after the MIT-licensed Obsidian theme Retroma by emarpiee). No Unity file is edited; switching it off puts everything back.", EditorStyles.wordWrappedMiniLabel);
+                EditorGUILayout.LabelField("Retroma: themes the whole editor from any colour you pick; backgrounds, panels, text and borders are derived from it. No Unity file is edited; switching it off puts everything back.", EditorStyles.wordWrappedMiniLabel);
                 EditorGUILayout.Space(4);
 
                 if (!EditorGUIUtility.isProSkin)

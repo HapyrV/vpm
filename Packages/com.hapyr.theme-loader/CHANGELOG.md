@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3 - 2026-11-30
+
+- The package description, README and settings page now describe the theme as it is: built from any colour you pick, with
+  presets, dotted backgrounds, title bar colours and theme files. The purple preset is now called "Retroma Classic (purple)".
+
 ## 1.2.2 - 2026-11-30
 
 - Fixed: at 200 % display scaling IMGUI checkboxes still showed Unity's older gradient design (only recoloured). They now

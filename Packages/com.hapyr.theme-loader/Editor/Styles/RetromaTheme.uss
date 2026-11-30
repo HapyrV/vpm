@@ -1,4 +1,4 @@
-/* Retroma neon-dark theme for UI Toolkit editor windows (Unity 2022.3).
+/* Retroma theme for UI Toolkit editor windows (Unity 2022.3).
    Use:  Hapyr.Retroma.Retroma.Apply(rootVisualElement);  then add the classes below.
    Colours come from RetromaVars.uss, which is generated from the accent (Tools > Retroma > Accent colour). */
 
@@ -25,7 +25,7 @@
     white-space: normal;
 }
 
-/* Obsidian-canvas style card and group */
+/* Card and group */
 .rtm-card {
     background-color: var(--rtm-panel);
     border-width: 1px;

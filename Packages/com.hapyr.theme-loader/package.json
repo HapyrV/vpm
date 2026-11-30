@@ -1,9 +1,9 @@
 {
   "name": "com.hapyr.theme-loader",
   "displayName": "Hapyr Theme Loader",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "unity": "2022.3",
-  "description": "Themes the whole Unity editor in Retroma, a neon-dark look derived from one accent colour (after the MIT-licensed Obsidian theme Retroma). Presets, theme files, dotted backgrounds. Nothing in Unity is edited and switching it off puts everything back. Settings: Tools > Hapyr > Theme Loader.",
+  "description": "Themes the whole Unity editor in Retroma, built from any colour you pick: backgrounds, panels, text and borders are all derived from it. Colour presets, optional dotted backgrounds, themed title bars, per-part switches and shareable theme files. Nothing in Unity is edited and switching it off puts everything back. Settings: Tools > Hapyr > Theme Loader.",
   "author": {
     "name": "Hapyr",
     "url": "https://github.com/HapyrV"
