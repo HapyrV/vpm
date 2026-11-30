@@ -1,0 +1,115 @@
+/* Retroma neon-dark theme for UI Toolkit editor windows (Unity 2022.3).
+   Use:  Hapyr.Retroma.Retroma.Apply(rootVisualElement);  then add the classes below.
+   Colours come from RetromaVars.uss, which is generated from the accent (Tools > Retroma > Accent colour). */
+
+.rtm-root {
+    background-color: var(--rtm-deep);
+    color: var(--rtm-text);
+    padding: 12px;
+}
+
+.rtm-root Label {
+    color: var(--rtm-text);
+}
+
+.rtm-title {
+    font-size: 20px;
+    color: var(--rtm-cyan);
+    margin-bottom: 2px;
+}
+
+.rtm-subtitle {
+    font-size: 11px;
+    color: var(--rtm-text-muted);
+    margin-bottom: 8px;
+    white-space: normal;
+}
+
+/* Obsidian-canvas style card and group */
+.rtm-card {
+    background-color: var(--rtm-panel);
+    border-width: 1px;
+    border-color: var(--rtm-accent);
+    border-radius: 6px;
+    padding: 10px;
+    margin: 4px 0;
+}
+
+.rtm-group {
+    background-color: var(--rtm-accent-10);
+    border-width: 1px;
+    border-color: var(--rtm-accent);
+    border-radius: 6px;
+    padding: 10px;
+    margin: 6px 0;
+}
+
+/* The small coloured label tab on top of a canvas group ("MY AVATAR", "LOGO DESIGNS") */
+.rtm-chip {
+    -unity-text-align: middle-left;
+    align-self: flex-start;
+    background-color: var(--rtm-accent);
+    color: white;
+    border-radius: 3px;
+    padding: 1px 8px;
+    margin-bottom: 4px;
+}
+
+.rtm-chip--cyan { background-color: var(--rtm-cyan); color: var(--rtm-deep); }
+.rtm-chip--yellow { background-color: var(--rtm-yellow); color: var(--rtm-deep); }
+
+/* Callouts (HelpBox replacement) */
+.rtm-help {
+    background-color: var(--rtm-panel);
+    border-width: 1px;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 4px 0;
+    white-space: normal;
+}
+
+.rtm-help--info { border-color: var(--rtm-cyan); }
+.rtm-help--warning { border-color: var(--rtm-yellow); }
+.rtm-help--error { border-color: var(--rtm-red); }
+
+/* Controls inside a .rtm-root */
+.rtm-root Button {
+    background-color: var(--rtm-panel);
+    color: var(--rtm-text);
+    border-width: 1px;
+    border-color: var(--rtm-accent);
+    border-radius: 6px;
+    padding: 5px 12px;
+    margin: 3px;
+    transition-property: background-color, border-color, color;
+    transition-duration: 0.15s;
+}
+
+.rtm-root Button:hover {
+    background-color: var(--rtm-raised);
+    border-color: var(--rtm-cyan);
+    color: var(--rtm-cyan);
+}
+
+.rtm-root Button:active {
+    background-color: var(--rtm-accent-45);
+    border-color: var(--rtm-accent-soft);
+    color: white;
+}
+
+.rtm-root Button:disabled {
+    opacity: 0.5;
+}
+
+.rtm-root TextField > .unity-base-text-field__input,
+.rtm-root ObjectField .unity-object-field__input {
+    background-color: var(--rtm-chrome);
+    color: var(--rtm-text);
+    border-width: 1px;
+    border-color: var(--rtm-blue);
+    border-radius: 6px;
+}
+
+.rtm-root TextField:focus > .unity-base-text-field__input {
+    border-color: var(--rtm-cyan);
+}

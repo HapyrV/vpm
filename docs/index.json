@@ -1,0 +1,108 @@
+{
+    "name":  "Hapyr Tools",
+    "id":  "com.hapyr.vpm",
+    "url":  "https://hapyrv.github.io/vpm/index.json",
+    "author":  "Hapyr",
+    "packages":  {
+                     "com.hapyr.font-loader":  {
+                                                   "versions":  {
+                                                                    "1.1.1":  {
+                                                                                  "name":  "com.hapyr.font-loader",
+                                                                                  "displayName":  "Hapyr Font Loader",
+                                                                                  "version":  "1.1.1",
+                                                                                  "unity":  "2022.3",
+                                                                                  "description":  "Uses your own fonts for the Unity editor\u0027s text (IMGUI and UI Toolkit), sized to match Unity\u0027s letter height. Install fonts from a .zip, a font file or the fonts installed in Windows. No fonts are included. Settings: Tools \u003e Hapyr \u003e Font Loader.",
+                                                                                  "author":  {
+                                                                                                 "name":  "Hapyr",
+                                                                                                 "url":  "https://github.com/HapyrV"
+                                                                                             },
+                                                                                  "license":  "MIT",
+                                                                                  "keywords":  [
+                                                                                                   "font",
+                                                                                                   "editor",
+                                                                                                   "theme",
+                                                                                                   "vrchat"
+                                                                                               ],
+                                                                                  "vpmDependencies":  {
+
+                                                                                                      },
+                                                                                  "legacyFolders":  {
+
+                                                                                                    },
+                                                                                  "legacyFiles":  {
+
+                                                                                                  },
+                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.font-loader-1.1.1.zip",
+                                                                                  "zipSHA256":  "7990032dec02653bed913edc549f7efabecd91a49d3d5d9f10b1cd7bee56163f"
+                                                                              }
+                                                                }
+                                               },
+                     "com.hapyr.menu-sorter":  {
+                                                   "versions":  {
+                                                                    "1.1.0":  {
+                                                                                  "name":  "com.hapyr.menu-sorter",
+                                                                                  "displayName":  "Hapyr Menu Sorter",
+                                                                                  "version":  "1.1.0",
+                                                                                  "unity":  "2022.3",
+                                                                                  "description":  "Sorts Unity\u0027s cluttered menus (Tools, GameObject, the Project right-click menu, Create, Window, Help and add-on menus in the top bar) into tidy submenus. Nothing inside your packages is edited. Settings: Tools \u003e Hapyr \u003e Menu Sorter.",
+                                                                                  "author":  {
+                                                                                                 "name":  "Hapyr",
+                                                                                                 "url":  "https://github.com/HapyrV"
+                                                                                             },
+                                                                                  "license":  "MIT",
+                                                                                  "keywords":  [
+                                                                                                   "menu",
+                                                                                                   "editor",
+                                                                                                   "tools",
+                                                                                                   "vrchat"
+                                                                                               ],
+                                                                                  "vpmDependencies":  {
+
+                                                                                                      },
+                                                                                  "legacyFolders":  {
+
+                                                                                                    },
+                                                                                  "legacyFiles":  {
+
+                                                                                                  },
+                                                                                  "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.menu-sorter-1.1.0.zip",
+                                                                                  "zipSHA256":  "9577aef40383da34c82bc3fc67dcfe437d6804c0e0e14a6c031d6df8a8eacdf9"
+                                                                              }
+                                                                }
+                                               },
+                     "com.hapyr.theme-loader":  {
+                                                    "versions":  {
+                                                                     "1.2.1":  {
+                                                                                   "name":  "com.hapyr.theme-loader",
+                                                                                   "displayName":  "Hapyr Theme Loader",
+                                                                                   "version":  "1.2.1",
+                                                                                   "unity":  "2022.3",
+                                                                                   "description":  "Themes the whole Unity editor in Retroma, a neon-dark look derived from one accent colour (after the MIT-licensed Obsidian theme Retroma). Presets, theme files, dotted backgrounds. Nothing in Unity is edited and switching it off puts everything back. Settings: Tools \u003e Hapyr \u003e Theme Loader.",
+                                                                                   "author":  {
+                                                                                                  "name":  "Hapyr",
+                                                                                                  "url":  "https://github.com/HapyrV"
+                                                                                              },
+                                                                                   "license":  "MIT",
+                                                                                   "keywords":  [
+                                                                                                    "theme",
+                                                                                                    "editor",
+                                                                                                    "dark",
+                                                                                                    "retroma",
+                                                                                                    "vrchat"
+                                                                                                ],
+                                                                                   "vpmDependencies":  {
+
+                                                                                                       },
+                                                                                   "legacyFolders":  {
+
+                                                                                                     },
+                                                                                   "legacyFiles":  {
+
+                                                                                                   },
+                                                                                   "url":  "https://hapyrv.github.io/vpm/packages/com.hapyr.theme-loader-1.2.1.zip",
+                                                                                   "zipSHA256":  "c14735ed6499513d1df6112a0dae1b4ebcdf0f0da032227869af8b7f9b70d571"
+                                                                               }
+                                                                 }
+                                                }
+                 }
+}

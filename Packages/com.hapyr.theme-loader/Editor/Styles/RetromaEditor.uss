@@ -1,0 +1,157 @@
+/* Retroma colours for every editor window. RetromaEditorTheme adds this sheet (and the generated colour variables) to each
+   window's root when the theme is on. Selectors start with .rtm-editor so they win over Unity's default theme.
+   Fonts are not set here: the Hapyr Font Loader package does that. */
+
+.rtm-editor {
+    color: var(--rtm-text);
+    /* No background-color here: on IMGUI windows the root sits above the IMGUI content and would hide it. */
+}
+
+
+.rtm-editor Label {
+    color: var(--rtm-text);
+}
+
+.rtm-editor Button {
+    background-color: var(--rtm-panel);
+    color: var(--rtm-text);
+    border-width: 1px;
+    border-color: var(--rtm-accent);
+    border-radius: 6px;
+}
+
+.rtm-editor Button:hover {
+    background-color: var(--rtm-raised);
+    border-color: var(--rtm-cyan);
+    color: var(--rtm-cyan);
+}
+
+.rtm-editor Button:active {
+    background-color: var(--rtm-accent-45);
+    border-color: var(--rtm-accent-soft);
+    color: white;
+}
+
+.rtm-editor .unity-base-text-field__input,
+.rtm-editor .unity-base-popup-field__input,
+.rtm-editor .unity-object-field-display {
+    background-color: var(--rtm-chrome);
+    color: var(--rtm-text);
+    border-color: var(--rtm-blue);
+    border-radius: 6px;
+}
+
+.rtm-editor .unity-base-text-field__input:focus {
+    border-color: var(--rtm-cyan);
+}
+
+.rtm-editor .unity-toggle__checkmark {
+    background-color: var(--rtm-chrome);
+    border-color: var(--rtm-accent-soft);
+}
+
+.rtm-editor .unity-box,
+.rtm-editor .unity-help-box {
+    background-color: var(--rtm-panel);
+    border-color: var(--rtm-accent);
+    border-radius: 6px;
+}
+
+.rtm-editor .unity-collection-view__item:hover {
+    background-color: var(--rtm-raised);
+}
+
+/* VRChat SDK panel: its sheet hard-codes greys for the dark theme (".dark .section-foldout > Toggle" and so on). Repeating a
+   class raises the specificity above those rules. Headers get 14px. */
+.rtm-editor .section-header.section-header,
+.rtm-editor .section-foldout.section-foldout > Toggle {
+    background-color: var(--rtm-raised);
+    border-color: var(--rtm-accent);
+}
+
+.rtm-editor .section-foldout.section-foldout > Toggle:hover {
+    background-color: var(--rtm-accent-45);
+}
+
+.rtm-editor .section-foldout.section-foldout > Toggle Label {
+    font-size: 14px;
+    color: var(--rtm-text);
+}
+
+.rtm-editor #toolbar ToolbarButton.active.active,
+.rtm-editor .buttons-row Button.active.active {
+    background-color: var(--rtm-accent-45);
+    color: white;
+}
+
+/* The Build section's body: VRChat paints it rgb(56, 56, 56) (stock window grey) with ".dark #build-foldout #unity-content"
+   (two ids and a class), and its top line rgb(26, 26, 26). The extra Foldout classes put these rules above VRChat's.
+   Transparent lets the themed window show through, like the other sections. */
+.rtm-editor #build-foldout.unity-foldout #unity-content.unity-foldout__content {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.rtm-editor #build-foldout.unity-foldout.section-foldout {
+    border-top-color: var(--rtm-chrome);
+}
+
+.rtm-editor #local-test-disabled-block,
+.rtm-editor #build-and-upload-disabled-block,
+.rtm-editor #main-action-disabled-block {
+    background-color: var(--rtm-chrome);
+}
+
+/* Labels that ask for bold (the VRChat SDK uses .text-bold and .field-label) are set apart by the soft accent colour. */
+.rtm-editor .text-bold,
+.rtm-editor .field-label {
+    color: var(--rtm-accent-soft);
+}
+
+/* The two thumbnail buttons are narrow: at 14px "Capture" breaks in the middle of the word. */
+.rtm-editor #select-new-thumbnail-btn,
+.rtm-editor #capture-thumbnail-from-scene-btn {
+    font-size: 12px;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+/* Poiyomi / Thry material inspector (ThryEditor's UI Toolkit inspector). It paints with its own variables on .thry-inspector
+   and on its dropdown menus; the doubled class puts these above ThryTheme.uss. Only colours change: sizes and fonts stay Thry's. */
+.rtm-editor .thry-inspector.thry-inspector,
+.rtm-editor .thry-dropdown-menu.thry-dropdown-menu {
+    --thry-background-color: var(--rtm-deep);
+    --thry-panel-background: var(--rtm-deep);
+    --thry-surface-color: var(--rtm-panel);
+    --thry-hover-color: var(--rtm-raised);
+    --thry-border-color: var(--rtm-accent-45);
+    --thry-control-border-color: var(--rtm-raised);
+    --thry-accent-color: var(--rtm-accent-soft);
+    --thry-range-fill-start: var(--rtm-accent);
+    --thry-range-fill-end: var(--rtm-accent-soft);
+    --thry-root-section-background: var(--rtm-raised);
+    --thry-root-section-hover-background: var(--rtm-accent-45);
+    --thry-section-background: var(--rtm-panel);
+    --thry-subsection-background: var(--rtm-panel);
+    --thry-subsection-hover-background: var(--rtm-raised);
+    --thry-input-background: var(--rtm-chrome);
+    --thry-selection-background: var(--rtm-accent-45);
+    --thry-value-color: var(--rtm-text);
+    --thry-caption-color: var(--rtm-text-soft);
+    --thry-muted-color: var(--rtm-text-muted);
+}
+
+/* Thry's checkboxes sit on the input colour, darker than the panel: an accent edge keeps them visible. */
+.rtm-editor .thry-inspector.thry-inspector .unity-toggle__checkmark {
+    border-color: var(--rtm-accent-45);
+}
+
+/* Property-row and ticked checkboxes: Thry's own rules name the full ancestry, so these have to as well (one class more wins). */
+.rtm-editor .thry-inspector .thry-material-controls .thry-property-value > .unity-toggle > .unity-toggle__input > .unity-toggle__checkmark,
+.rtm-editor .thry-inspector .thry-material-controls .unity-toggle:checked > .unity-toggle__input > .unity-toggle__checkmark {
+    border-color: var(--rtm-accent-45);
+}
+
+.rtm-editor .thry-inspector .thry-material-controls .unity-disabled .thry-property-value > .unity-toggle > .unity-toggle__input > .unity-toggle__checkmark,
+.rtm-editor .thry-inspector .thry-material-controls .thry-property-value > .unity-toggle.unity-disabled > .unity-toggle__input > .unity-toggle__checkmark {
+    border-color: var(--thry-disabled-border);
+}

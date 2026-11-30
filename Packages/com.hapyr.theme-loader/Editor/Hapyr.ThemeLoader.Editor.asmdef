@@ -1,0 +1,16 @@
+{
+    "name": "Hapyr.ThemeLoader.Editor",
+    "rootNamespace": "Hapyr.Retroma",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
